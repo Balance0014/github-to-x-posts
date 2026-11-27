@@ -1,6 +1,8 @@
-# GitHub to X Posts
+# GitHub to X Posts: turn trending GitHub projects into X posts
 
 ![GitHub to X Posts social preview](assets/social-preview.png)
+
+by [Balance Zhao](https://x.com/balance0014)
 
 A Codex skill for turning useful GitHub discoveries into Chinese-language X posts that people outside developer circles can understand. It finds a promising project, verifies what someone can actually do with it, and hands over post copy, a demo video with checked reuse rights, and a separate GitHub link for the first reply.
 
@@ -50,10 +52,36 @@ Separate firsthand observations from an author's demo and from inference. Check 
 
 This repository is the portable source of truth for the skill. It contains a general workflow and a blank worksheet, without private account analytics, personal experiments, unpublished post assets, or credentials.
 
+## FAQ
+
+**How do I find trending GitHub projects worth posting about?**  
+Ask the skill for a daily search. It looks for projects that are relatively new and already show interest, and gives you two candidates (one practical, one surprising) with dated evidence of both, so you can pick before anything gets written.
+
+**Is it a GitHub trending bot that posts automatically?**  
+No. A trending bot tweets repos as they climb a list. This skill checks what the project actually does, looks for competing posts on X, and writes one post at a time. You upload the video and click Post yourself.
+
+**Does it write in English?**  
+The instructions are in English; the default post is in Chinese, written for readers outside developer circles.
+
+**Can I reuse the project's demo video?**  
+Only if you have the right to. The skill checks reuse rights before it hands over a video, because attribution alone isn't permission.
+
+**Which agent does it work with?**  
+Codex, with web access. It doesn't need your X account to write the copy; typing the post into X needs your own Chrome or Edge session.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
 ---
 
-**More from [Balance Zhao](https://github.com/Balance0014):** [Post-quantum blockchain map](https://github.com/Balance0014/post-quantum-blockchains) (open for submissions) · [claim-check](https://github.com/Balance0014/claude-code-claim-check) · [when-to-clear](https://github.com/Balance0014/claude-code-when-to-clear) · [one-person-ai-company](https://github.com/Balance0014/one-person-ai-company) · [telegram-rug-checker](https://github.com/Balance0014/telegram-rug-checker)
+<!-- more-from:start -->
+## More from Balance Zhao
+
+Open-source tools by [Balance Zhao](https://github.com/Balance0014), an AI and crypto creator who researches post-quantum blockchains. New tools are posted on [X @balance0014](https://x.com/balance0014).
+
+- **Crypto research:** [Post-quantum blockchain map](https://github.com/Balance0014/post-quantum-blockchains) · [Rug-pull and honeypot checker bot for Telegram](https://github.com/Balance0014/telegram-rug-checker) · [Bitcoin and economic cycle dashboard](https://github.com/Balance0014/cycle-board-public)
+- **Claude Code and AI agents:** [Claude Code Stop hook that checks "done" claims](https://github.com/Balance0014/claude-code-claim-check) · [Claude Code token usage report and /clear reminder](https://github.com/Balance0014/claude-code-when-to-clear) · [One-person AI company playbook](https://github.com/Balance0014/one-person-ai-company)
+- **AI video and content:** [Explainer video skill for coding agents](https://github.com/Balance0014/source-to-explainer-video) · [AI pet video storyboard skill](https://github.com/Balance0014/ai-pet-short-video-director) · [Translate English videos to Chinese subtitles](https://github.com/Balance0014/video-translation-x-post) · **Trending GitHub projects to X posts** (this repo)
+- **Finding users:** [Reddit lead finder Chrome extension](https://github.com/Balance0014/reddit-lead-finder)
+<!-- more-from:end -->
